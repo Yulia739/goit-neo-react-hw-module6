@@ -1,0 +1,6 @@
+[
+  { "id": "id-1", "name": "John Snow", "number": "111-11-11" },
+  { "id": "id-2", "name": "Jane Snow", "number": "256-43-49" },
+  { "id": "id-3", "name": "John Targarien", "number": "788-22-66" },
+  { "id": "id-4", "name": "Dany Targarien", "number": "123-76-98" }
+]
